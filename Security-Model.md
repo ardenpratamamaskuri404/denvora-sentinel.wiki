@@ -2,12 +2,13 @@
 
 ## Safe-Use Boundary
 
-Denvora Sentinel is strictly a **defensive inspection toolkit**. Use it only against repositories, files, and systems you own or have explicit authorization to assess. Sentinel must never add features for unauthorized access, credential validation/exploitation, stealth, evasion, or disruption.
+Denvora Sentinel is strictly a **defensive inspection toolkit**. Use it only against repositories, files, domains, and systems you own or have explicit authorization to assess (or passive public link-safety checks). Sentinel must never add features for unauthorized exploitation, credential brute-forcing, stealth, evasion, or disruption.
 
 ## Core Security Guarantees
 
 - **Zero Raw Secret Persistence:** Matched secret values are redacted before reaching terminal output, logs, SQLite storage, JSON, HTML, or SARIF reports.
-- **No Network Calls in Local Secret Scanning:** Local secret and config inspections execute 100% offline. Any future dependency advisory lookups require explicit, documented behavior and an `--offline` mode.
+- **No Network Calls in Local Secret & Config Scanning:** Local secret and configuration inspections execute 100% offline. Dependency advisory and online domain checks support explicit `--offline` modes.
+- **SSRF & Passive Safety for `dvs domain` / `dvs url` (`v0.5`):** Enforces private/loopback/metadata IP redirect blocking, strict timeouts, capped response reads, and zero JavaScript execution or payload downloads.
 - **ReDoS Prevention:** All built-in and user-defined regex rules run on Go's linear-time `RE2` (`regexp`) engine.
 - **Traversal Safeguards:** Binary files, oversized files, and symlink escapes outside the canonical scan root are guarded by default.
 - **Separate Severity & Confidence:** Every finding distinguishes potential impact (**Severity**) from pattern certainty (**Confidence**).

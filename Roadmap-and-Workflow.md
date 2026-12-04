@@ -1,25 +1,32 @@
 # Release Roadmap & Git Workflow
 
-## Phased Release Plan
+## Phased Core Release Plan (`Phase 0` → `v1.0`)
 
-| Phase | Milestone | Focus |
-|---|---|---|
-| **Phase 0** | Product Foundation | Governance, specs freeze, Go module skeleton, `dvs version`, CI workflow |
-| **v0.1** | CLI & TUI Foundation | Cobra command tree, shared `internal/app` interfaces, Bubble Tea TUI shell |
-| **v0.2** | Secret Scanner | Safe local walker, RE2 rules, redaction pipeline, JSON v1, fixtures |
-| **v0.3** | Configuration Auditor | Scoped local config checks and remediation fixtures |
-| **v0.4** | Dependency Auditor | Manifest/lockfile parsing and explicit online/offline advisory lookups |
-| **v0.5** | Code Security Analyzer | Scoped pattern checks with confidence labels and false-positive tests |
-| **v0.6** | Reporting & History | Pure-Go SQLite sanitized history and accessible HTML export |
-| **v0.7** | CI/CD, SARIF & Policy Gates | SARIF 2.1.0, `--fail-on <severity>`, `dvs history clear`, `dvs init` |
-| **v0.8** | Quality & Release Candidate | Large-repo benchmarks, multi-size TUI tests, threat review |
-| **v1.0** | Stable Release | Frozen contracts, cross-platform binaries, changelog, release notes |
+| Phase | Milestone | Focus | Status |
+|---|---|---|---|
+| **Phase 0** | Product Foundation | Governance, specs freeze, Go module skeleton, `dvs version`, CI workflow | Done |
+| **v0.1** | CLI & TUI Foundation | Cobra command tree, shared `internal/app` interfaces, Bubble Tea TUI shell | Done |
+| **v0.2** | Secret Scanner | Safe local walker, RE2 rules, redaction pipeline, JSON v1, fixtures | Done |
+| **v0.3** | Configuration Auditor | Scoped Dockerfile/Compose/`.env`/app config checks & remediation fixtures | Done |
+| **v0.4** | Dependency Auditor | Manifest/lockfile parsing and explicit `--offline` / OSV advisory checks | Next |
+| **v0.5** | Domain & URL Safety | Multi-engine check (`Lexical`, `DNS`, `RDAP`, `TLS`, `HTTP`, `Tech Fingerprint`) | Planned |
+| **v0.6** | Code & Git History | Scoped heuristic code analyzer + `dvs git-history` commit leak scan | Planned |
+| **v0.7** | History, HTML & SARIF | Pure-Go SQLite history, HTML/SARIF 2.1.0, `--fail-on`, `dvs history clear`, `dvs init` | Planned |
+| **v0.8** | Quality & Release Candidate | Large-repo benchmarks, multi-size TUI tests, threat model review | Planned |
+| **v1.0** | Stable Core Release | Frozen contracts, signed binaries, changelog, public release notes | Planned |
+
+## Long-Term Cybersecurity Suite (`v1.5` → `v3.0`)
+
+- **v1.5:** AST-based SAST taint analysis, SBOM (`CycloneDX`/`SPDX`), and opt-in multi-engine threat-intel feeds.
+- **v2.0:** Infrastructure & IaC (`Terraform`, `Kubernetes`, `GitHub Actions`), containers, and authorized read-only cloud CSPM.
+- **v2.5:** Blue-Team host hardening (`dvs host`), YARA/webshell triage (`dvs yara`), and log forensics (`dvs logs`).
+- **v3.0:** Open Plugin SDK (`YAML`, `YARA`, `OPA/Rego`, optional Python AI/DFIR worker) and compliance mapping (`OWASP`, `CIS`, `SOC 2`).
 
 Track live progress on the **[Denvora Sentinel Release Roadmap Project](https://github.com/users/ardenpratamamaskuri404/projects/2)**.
 
 ## Mandatory Repository Rules
 
 1. **English by Default:** All source code, comments, documentation, commit messages, and PRs must be written in English.
-2. **Pull Requests Required for `main`:** Never develop or push directly to `main`. Every merge to `main` requires a Pull Request.
+2. **Pull Requests Required for `main`:** Never develop or push directly to `main`. Every merge to `main` requires a Pull Request (enforced by branch ruleset).
 3. **Commit Every Change:** Commit every addition, edit, fix, or documentation update promptly using focused, atomic Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `test:`, `security:`).
-4. **Apache-2.0 License:** All contributions follow the Apache License 2.0.
+4. **Apache-2.0 License:** All contributions follow the Apache License 2.0 (`LICENSE` + `NOTICE`).
