@@ -17,7 +17,7 @@
 
 ## Long-Term Cybersecurity Suite (`v1.5` → `v3.0`)
 
-- **v1.5 *(Done — `v1.5.0`–`v1.5.2`)*:** Go AST SAST taint & server/TLS checks (`AST-GO-001..003`), SBOM (`CycloneDX 1.5` / `SPDX 2.3` via `dvs sbom`), Threat-Intel IOC lookup (`threatintel`), smart `dvs check`, hardened `dvs update`, obsidian-silver TUI overhaul, plus SLSA Build Provenance Attestation (`actions/attest-build-provenance`) & deterministic reproducible builds (`TM-10`).
+- **v1.5 *(Done — `v1.5.0`–`v1.5.3`)*:** Go AST SAST (`AST-GO-001..003`), SBOM (`CycloneDX 1.5` / `SPDX 2.3` via `dvs sbom`), keyless Cloudflare Security DoH Threat-Intel + HTTP payload malware checks (`DOM-HTTP-*`), smart `dvs check`, hardened `dvs update`, full-screen obsidian-silver TUI + detailed Domain breakdown, and SLSA Build Provenance Attestation (`actions/attest-build-provenance`) + deterministic builds (`TM-10`).
 - **v2.0:** Infrastructure & IaC (`Terraform`, `Kubernetes`, `GitHub Actions`), containers, and authorized read-only cloud CSPM.
 - **v2.5:** Blue-Team host hardening (`dvs host`), YARA/webshell triage (`dvs yara`), and log forensics (`dvs logs`).
 - **v3.0:** Open Plugin SDK (`YAML`, `YARA`, `OPA/Rego`, optional Python AI/DFIR worker) and compliance mapping (`OWASP`, `CIS`, `SOC 2`).

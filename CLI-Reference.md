@@ -2,7 +2,7 @@
 
 **Executable:** `dvs`
 
-> **Active v1.5.0 Contract:** All 18 CLI commands and the redesigned `dvs` TUI are active and verified across Linux, Windows, and macOS.
+> **Active v1.5.3 Contract:** All 18 CLI commands and the full-screen monochrome `dvs` TUI are active and verified across Linux, Windows, and macOS.
 
 ## Commands
 
@@ -19,7 +19,7 @@
 | `dvs deps <path>` | Inspect `go.mod`, `package-lock.json`, `requirements.txt` (`--offline` supported) | Active (`v1.0`) |
 | `dvs code <path>` | Run Go AST SAST (`AST-GO-001..003`) plus JS/TS & Python security checks | Active (`v1.5`) |
 | `dvs git-history [path]` | Scan Git commit history diffs with redaction + `--print-hook`/`--install-hook` | Active (`v1.0`) |
-| `dvs domain <domain>` / `dvs url <url>` | Multi-engine safety (`Lexical`, `DNS`, `RDAP`, `TLS`, `HTTP`, `Tech`, `Threat-Intel`) | Active (`v1.5`) |
+| `dvs domain <domain>` / `dvs url <url>` | Multi-engine safety (`Lexical`, `DNS`, `RDAP`, `TLS`, `HTTP` + payload checks, `Tech`, `Cloudflare DoH Threat-Intel`) | Active (`v1.5.3`) |
 | `dvs sbom <path>` | Export CycloneDX 1.5 or SPDX 2.3 JSON SBOM from local manifests | Active (`v1.5`) |
 | `dvs update [--check]` | Self-update to latest verified GitHub release (`SHA256SUMS`) | Active (`v1.5`) |
 | `dvs findings` | Browse persisted sanitized findings (`--scan-id`, `--severity`) | Active (`v1.0`) |

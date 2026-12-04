@@ -4,7 +4,7 @@
 
 Welcome to the official **Denvora Sentinel** (`dvs`) Wiki — a CLI-first application security toolkit built in Go for developers and security practitioners.
 
-> **Current Status:** **`v1.5.2` Hardened Supply-Chain & AppSec Release** (`Phase 0` → `v1.5.2` complete; Go `1.26+`, cross-platform CLI + monochrome Bubble Tea TUI + SLSA provenance attestations).
+> **Current Status:** **`v1.5.3` Hardened Supply-Chain, Full-Screen TUI & Deep Threat-Intel Release** (`Phase 0` → `v1.5.3` complete; Go `1.26+`, monochrome TUI, keyless Cloudflare DoH Threat-Intel + HTTP payload inspection, and SLSA provenance attestations).
 
 ## Navigation
 
@@ -33,7 +33,7 @@ Welcome to the official **Denvora Sentinel** (`dvs`) Wiki — a CLI-first applic
 ## Quick Install
 
 ```bash
-go install github.com/ardenpratamamaskuri404/denvora-sentinel/cmd/dvs@v1.5.2
+go install github.com/ardenpratamamaskuri404/denvora-sentinel/cmd/dvs@v1.5.3
 dvs version
 ```
 
