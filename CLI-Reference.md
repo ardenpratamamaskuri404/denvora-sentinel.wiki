@@ -2,23 +2,26 @@
 
 **Executable:** `dvs`
 
-> **Stable v1.0.0 Contract:** All 15 core CLI commands and `dvs` TUI are active and verified across Linux, Windows, and macOS.
+> **Active v1.5.0 Contract:** All 18 CLI commands and the redesigned `dvs` TUI are active and verified across Linux, Windows, and macOS.
 
 ## Commands
 
 | Command | Purpose | Status |
 |---|---|---:|
-| `dvs` | Launch interactive TUI (or help in non-TTY) | Active (`v1.0`) |
+| `dvs` | Launch redesigned interactive TUI (with block banner, `1`–`7` tabs, scope warnings) | Active (`v1.5`) |
+| `dvs check <target>` | Smart check — auto-detect local folder, domain, or URL | Active (`v1.5`) |
 | `dvs version` | Print version, commit, build date, Go version | Active (`v1.0`) |
 | `dvs settings` | Print resolved Sentinel config path and non-secret settings | Active (`v1.0`) |
 | `dvs rules` | List active rules (`secrets`, `audit-config`, `code`) and rule-set version | Active (`v1.0`) |
-| `dvs scan <path>` | Run enabled local scanners (`secrets`, `audit-config`, `deps`, `code`) | Active (`v1.0`) |
+| `dvs scan <path>` | Run enabled local scanners (`secrets`, `audit-config`, `deps`, `code` + Go AST SAST) | Active (`v1.5`) |
 | `dvs secrets <path>` | Run only the Secret Scanner (`--show-context` redacted) | Active (`v1.0`) |
 | `dvs audit-config <path>` | Inspect Docker/Compose/`.env`/config files for risky settings | Active (`v1.0`) |
 | `dvs deps <path>` | Inspect `go.mod`, `package-lock.json`, `requirements.txt` (`--offline` supported) | Active (`v1.0`) |
-| `dvs code <path>` | Run scoped heuristic Go, JS/TS, and Python security checks | Active (`v1.0`) |
+| `dvs code <path>` | Run Go AST SAST (`AST-GO-001..003`) plus JS/TS & Python security checks | Active (`v1.5`) |
 | `dvs git-history [path]` | Scan Git commit history diffs with redaction + `--print-hook`/`--install-hook` | Active (`v1.0`) |
-| `dvs domain <domain>` / `dvs url <url>` | Multi-engine domain/URL safety (`SAFE`/`CAUTION`/`RISKY`) + tech clues (`--offline` supported) | Active (`v1.0`) |
+| `dvs domain <domain>` / `dvs url <url>` | Multi-engine safety (`Lexical`, `DNS`, `RDAP`, `TLS`, `HTTP`, `Tech`, `Threat-Intel`) | Active (`v1.5`) |
+| `dvs sbom <path>` | Export CycloneDX 1.5 or SPDX 2.3 JSON SBOM from local manifests | Active (`v1.5`) |
+| `dvs update [--check]` | Self-update to latest verified GitHub release (`SHA256SUMS`) | Active (`v1.5`) |
 | `dvs findings` | Browse persisted sanitized findings (`--scan-id`, `--severity`) | Active (`v1.0`) |
 | `dvs history` / `dvs history clear` | List or prune/clear saved SQLite scan history (`--before`, `--yes`) | Active (`v1.0`) |
 | `dvs report` | Export saved or direct reports (`text`, `json`, `html`, `sarif`) | Active (`v1.0`) |

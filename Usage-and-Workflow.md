@@ -6,15 +6,19 @@ Modern projects collect accidental secrets in `.env` and config files, insecure 
 
 ## Intended Workflows
 
-- **Interactive TUI (`dvs`):** Browse dashboard totals, start scans (`r`), filter findings (`/`), inspect redacted evidence and remediation, and export reports.
+- **Interactive TUI (`dvs`):** Browse dashboard totals & scope controls, switch tabs with `1`–`7`, start scans (`s`/`r`), inspect domains (`d`), filter findings (`/`), and view CLI quick-help (`?`).
 - **Direct CLI:**
   - `dvs version` — binary and rule-set metadata
-  - `dvs scan .` — run enabled local scanners (`--format text|json|sarif`, `--fail-on <severity>`)
+  - `dvs check <path|domain|url>` — smart one-command target detection & scan
+  - `dvs scan .` — run enabled local scanners including Go AST SAST (`--format text|json|html|sarif`, `--fail-on <severity>`)
   - `dvs secrets . --show-context` — run Secret Scanner only with redacted line context
   - `dvs audit-config ./deploy` — inspect application configuration files
   - `dvs deps . --offline` — inspect dependency manifests/lockfiles
+  - `dvs sbom . --format cyclonedx` — export CycloneDX 1.5 or SPDX 2.3 JSON SBOM
+  - `dvs domain example.com` / `dvs url https://example.com` — passive safety + Threat-Intel check
   - `dvs report --scan-id <id> --format html --output report.html` — export sanitized reports
-  - `dvs history` / `dvs history clear` — inspect or prune local SQLite history
+  - `dvs history` / `dvs history clear --yes` — inspect or prune local SQLite history
+  - `dvs update [--check]` — self-update to latest SHA-256 verified release
 
 ## End-to-End Pipeline
 

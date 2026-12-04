@@ -4,7 +4,7 @@
 
 Welcome to the official **Denvora Sentinel** (`dvs`) Wiki — a CLI-first application security toolkit built in Go for developers and security practitioners.
 
-> **Current Status:** **`v1.0.0` Stable Core Release** (`Phase 0` → `v1.0` complete; Go `1.26+`, cross-platform CLI + Bubble Tea TUI).
+> **Current Status:** **`v1.5.0` AppSec, SBOM & UX Release** (`Phase 0` → `v1.5` complete; Go `1.26+`, cross-platform CLI + Bubble Tea TUI).
 
 ## Navigation
 
@@ -13,7 +13,7 @@ Welcome to the official **Denvora Sentinel** (`dvs`) Wiki — a CLI-first applic
 - **[Architecture](Architecture)** — Modular monolith architecture, domain models, and data flow
 - **[CLI Reference](CLI-Reference)** — Commands, flags, exit codes, and JSON/SARIF output contracts
 - **[Security Model](Security-Model)** — Detection policy, redaction rules, threat model, and safe-use boundaries
-- **[Release Process & Workflow](Roadmap-and-Workflow)** — Phased releases (`Phase 0` → `v1.0`), `release/*` branches, PR-to-`main` policy, and commit discipline
+- **[Release Process & Workflow](Roadmap-and-Workflow)** — Phased releases (`Phase 0` → `v1.5` + `v2.0`–`v3.0`), `release/*` branches, PR-to-`main` policy, and commit discipline
 
 ## Core Principles
 
@@ -33,8 +33,8 @@ Welcome to the official **Denvora Sentinel** (`dvs`) Wiki — a CLI-first applic
 ## Quick Install
 
 ```bash
-go install github.com/ardenpratamamaskuri404/denvora-sentinel/cmd/dvs@v1.0.0
+go install github.com/ardenpratamamaskuri404/denvora-sentinel/cmd/dvs@v1.5.0
 dvs version
 ```
 
-Or download prebuilt archives (`SHA256SUMS` verified) from [GitHub Releases](https://github.com/ardenpratamamaskuri404/denvora-sentinel/releases).
+Or download prebuilt archives (`SHA256SUMS` verified) from [GitHub Releases](https://github.com/ardenpratamamaskuri404/denvora-sentinel/releases), or upgrade an existing install automatically with `dvs update`.
