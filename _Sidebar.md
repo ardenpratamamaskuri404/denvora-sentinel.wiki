@@ -1,10 +1,11 @@
 ### Denvora Sentinel
 
 - [[Home]]
+- [[Usage & Workflow|Usage-and-Workflow]]
 - [[Architecture]]
 - [[CLI Reference|CLI-Reference]]
 - [[Security Model|Security-Model]]
-- [[Roadmap & Workflow|Roadmap-and-Workflow]]
+- [[Roadmap & Release Process|Roadmap-and-Workflow]]
 
 ---
 

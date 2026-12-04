@@ -9,10 +9,11 @@ Welcome to the official **Denvora Sentinel** (`dvs`) Wiki — a CLI-first applic
 ## Navigation
 
 - **[Home](Home)** — Overview, design principles, and quick links
+- **[Usage & System Workflow](Usage-and-Workflow)** — Purpose, use cases, how to run `dvs`, and internal pipeline
 - **[Architecture](Architecture)** — Modular monolith architecture, domain models, and data flow
 - **[CLI Reference](CLI-Reference)** — Commands, flags, exit codes, and JSON/SARIF output contracts
-- **[Security Model](Security-Model)** — Detection policy, redaction rules, and safe-use boundaries
-- **[Roadmap & Git Workflow](Roadmap-and-Workflow)** — Phased releases (`Phase 0` → `v1.0`), PR-to-`main` policy, and commit discipline
+- **[Security Model](Security-Model)** — Detection policy, redaction rules, threat model, and safe-use boundaries
+- **[Release Process & Workflow](Roadmap-and-Workflow)** — Phased releases (`Phase 0` → `v1.0`), `release/*` branches, PR-to-`main` policy, and commit discipline
 
 ## Core Principles
 
@@ -26,4 +27,4 @@ Welcome to the official **Denvora Sentinel** (`dvs`) Wiki — a CLI-first applic
 - Repository: https://github.com/ardenpratamamaskuri404/denvora-sentinel
 - Roadmap Board: https://github.com/users/ardenpratamamaskuri404/projects/2
 - Security Policy & Private Reporting: https://github.com/ardenpratamamaskuri404/denvora-sentinel/security/advisories/new
-- License: **Apache License 2.0**
+- License: **Apache License 2.0** (`LICENSE` + `NOTICE`)
