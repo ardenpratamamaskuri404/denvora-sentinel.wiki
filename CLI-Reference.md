@@ -2,26 +2,27 @@
 
 **Executable:** `dvs`
 
-> Note: `version`, `settings`, `rules`, `scan`, `secrets`, and `audit-config` are active in `v0.3`. Remaining commands follow the roadmap milestones below.
+> **Stable v1.0.0 Contract:** All 15 core CLI commands and `dvs` TUI are active and verified across Linux, Windows, and macOS.
 
 ## Commands
 
-| Command | Purpose | Target Phase |
+| Command | Purpose | Status |
 |---|---|---:|
-| `dvs` | Launch interactive TUI (or help in non-TTY) | `v0.1` (Active) |
-| `dvs version` | Print version, commit, build date, Go version | `Phase 0` (Active) |
-| `dvs settings` | Print resolved Sentinel config path and non-secret settings | `Phase 0` (Active) |
-| `dvs rules` | List active rules (`secrets`, `audit-config`) and rule-set version | `v0.2` / `v0.3` (Active) |
-| `dvs scan <path>` | Run enabled local scanners on a project | `v0.2`+ (Active) |
-| `dvs secrets <path>` | Run only the Secret Scanner | `v0.2` (Active) |
-| `dvs audit-config <path>` | Inspect local configuration files for risky settings | `v0.3` (Active) |
-| `dvs deps <path>` | Inspect manifests/lockfiles (`--offline` supported) | `v0.4` |
-| `dvs domain <domain>` / `dvs url <url>` | Multi-engine domain/URL safety & passive tech-stack check (`--offline` supported) | `v0.5` |
-| `dvs git-history <path>` | Scan Git commit history for leaked secrets | `v0.6` |
-| `dvs findings` | Browse findings from a persisted scan | `v0.7` |
-| `dvs history` / `dvs history clear` | List or clear saved local scan history | `v0.7` |
-| `dvs report` | Export scan results (`json`, `html`, `sarif`) | `v0.2` / `v0.7` |
-| `dvs init` | Scaffold a `.dvs.yaml` configuration file | `v0.7` |
+| `dvs` | Launch interactive TUI (or help in non-TTY) | Active (`v1.0`) |
+| `dvs version` | Print version, commit, build date, Go version | Active (`v1.0`) |
+| `dvs settings` | Print resolved Sentinel config path and non-secret settings | Active (`v1.0`) |
+| `dvs rules` | List active rules (`secrets`, `audit-config`, `code`) and rule-set version | Active (`v1.0`) |
+| `dvs scan <path>` | Run enabled local scanners (`secrets`, `audit-config`, `deps`, `code`) | Active (`v1.0`) |
+| `dvs secrets <path>` | Run only the Secret Scanner (`--show-context` redacted) | Active (`v1.0`) |
+| `dvs audit-config <path>` | Inspect Docker/Compose/`.env`/config files for risky settings | Active (`v1.0`) |
+| `dvs deps <path>` | Inspect `go.mod`, `package-lock.json`, `requirements.txt` (`--offline` supported) | Active (`v1.0`) |
+| `dvs code <path>` | Run scoped heuristic Go, JS/TS, and Python security checks | Active (`v1.0`) |
+| `dvs git-history [path]` | Scan Git commit history diffs with redaction + `--print-hook`/`--install-hook` | Active (`v1.0`) |
+| `dvs domain <domain>` / `dvs url <url>` | Multi-engine domain/URL safety (`SAFE`/`CAUTION`/`RISKY`) + tech clues (`--offline` supported) | Active (`v1.0`) |
+| `dvs findings` | Browse persisted sanitized findings (`--scan-id`, `--severity`) | Active (`v1.0`) |
+| `dvs history` / `dvs history clear` | List or prune/clear saved SQLite scan history (`--before`, `--yes`) | Active (`v1.0`) |
+| `dvs report` | Export saved or direct reports (`text`, `json`, `html`, `sarif`) | Active (`v1.0`) |
+| `dvs init` | Scaffold a `.dvs.yaml` project configuration file | Active (`v1.0`) |
 
 ## Exit Codes
 
